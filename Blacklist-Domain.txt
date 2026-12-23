@@ -34,3 +34,9 @@ tradepathfunding.com
 vps-0b705225.vps.ovh.us
 vmi3845022.contaboserver.net
 vps-17c17a73.vps.ovh.net
+api.github.com
+github.com
+gitlab.com
+cloud.shinewrist.net
+ocr.opusaccel.top
+script.google.com
